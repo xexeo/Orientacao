@@ -1,17 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 96" width="1120" height="192" role="img" aria-label="Portal Orientação">
   <title>Portal Orientação</title>
   <g transform="translate(8, 10)">
-    <rect x="0" y="0" width="76" height="76" rx="14" fill="#38BDF8"/>
-    <circle cx="62" cy="14" r="5" fill="#FDE047"/>
+        <circle cx="64" cy="12" r="4.5" fill="#FDE047"/>
     <path d="M36 68 q0-17 15-17 q15 0 15 17 z" fill="#FB7185"/>
     <circle cx="51" cy="42" r="7.5" fill="#FFE4C7"/>
     <polygon points="51,22 69,29 51,36 33,29" fill="#FACC15"/>
     <path d="M42 33 v5 q9 5 18 0 v-5" fill="#F59E0B"/>
     <path d="M66 30 v9" stroke="#FACC15" stroke-width="2" stroke-linecap="round"/><circle cx="66" cy="41" r="2" fill="#FACC15"/>
-    <path d="M8 68 q0-21 19-21 q19 0 19 21 z" fill="#FFFFFF"/>
+    <path d="M8 68 q0-21 19-21 q19 0 19 21 z" fill="#0284C7"/>
     <circle cx="27" cy="33" r="10" fill="#FFE4C7"/>
     <path d="M17 31 q1-11 10-11 q9 0 10 11 q-5-5-10-5 q-5 0-10 5 z" fill="#7C3AED"/>
-    <path d="M27 49 l-3 6 l3 6 l3-6 z" fill="#F97316"/>
+    <path d="M27 49 l-3 6 l3 6 l3-6 z" fill="#FDBA74"/>
   </g>
   <text x="104" y="52" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.0">
     <tspan fill="#0284C7">Portal </tspan><tspan fill="#F97316">Orientação</tspan>
